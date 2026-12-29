@@ -383,7 +383,7 @@ function renderStaticPostPage(post, bodyHtml, toc, relatedPosts) {
         author: {
           '@type': 'Organization',
           name: post.author,
-          url: `${SITE_ORIGIN}/about.html`,
+          url: `${SITE_ORIGIN}/about`,
         },
         publisher: {
           '@type': 'Organization',
@@ -403,7 +403,7 @@ function renderStaticPostPage(post, bodyHtml, toc, relatedPosts) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_ORIGIN}/` },
-          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_ORIGIN}/blog.html` },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_ORIGIN}/blog` },
           { '@type': 'ListItem', position: 3, name: post.title, item: canonicalUrl },
         ],
       },
@@ -485,20 +485,20 @@ ${relatedPosts.map(buildPostCardHtml).join('\n')}
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="/index.html" class="brand">
+      <a href="/" class="brand">
         <img src="/assets/images/brand/airsoft-comics-logo-white.png" alt="AirSoft Comics logo" class="brand-logo" width="125" height="46" />
       </a>
 
       <nav class="primary-nav" aria-label="Primary Navigation">
-        <a href="/index.html">Home</a>
-        <a href="/services.html">Services</a>
-        <a href="/about.html">About Us</a>
-        <a href="/blog.html" class="is-active" aria-current="page">Blog</a>
-        <a href="/contact.html">Contact Us</a>
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/about">About Us</a>
+        <a href="/blog" class="is-active" aria-current="page">Blog</a>
+        <a href="/contact">Contact Us</a>
       </nav>
 
       <div style="display:flex;align-items:center;gap:0.75rem;">
-        <a href="/contact.html" class="btn btn--amber btn--sm header-cta">Get a Quote →</a>
+        <a href="/contact" class="btn btn--amber btn--sm header-cta">Get a Quote →</a>
         <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
           <span></span><span></span><span></span>
         </button>
@@ -507,13 +507,13 @@ ${relatedPosts.map(buildPostCardHtml).join('\n')}
 
     <div class="mobile-drawer" id="mobile-drawer">
       <div class="mobile-drawer-links">
-        <a href="/index.html">Home</a>
-        <a href="/services.html">Services &amp; Portfolio</a>
-        <a href="/about.html">About Us</a>
-        <a href="/blog.html" class="is-active">Blog</a>
-        <a href="/contact.html">Contact Us</a>
+        <a href="/">Home</a>
+        <a href="/services">Services &amp; Portfolio</a>
+        <a href="/about">About Us</a>
+        <a href="/blog" class="is-active">Blog</a>
+        <a href="/contact">Contact Us</a>
       </div>
-      <a href="/contact.html" class="btn btn--amber btn--full">Request a Free Quote →</a>
+      <a href="/contact" class="btn btn--amber btn--full">Request a Free Quote →</a>
     </div>
   </header>
 
@@ -524,12 +524,12 @@ ${relatedPosts.map(buildPostCardHtml).join('\n')}
         <div class="post-hero-inner">
           <nav aria-label="Breadcrumb">
             <ol class="post-breadcrumbs">
-              <li><a href="/index.html">Home</a></li>
-              <li><a href="/blog.html">Blog</a></li>
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog">Blog</a></li>
               <li aria-current="page">${escapeHtml(post.category)}</li>
             </ol>
           </nav>
-          <a href="/blog.html" class="post-back-link">← Back to Blog</a>
+          <a href="/blog" class="post-back-link">← Back to Blog</a>
           <div class="post-meta-row">
             <span class="blog-category-tag">${escapeHtml(post.category)}</span>
             <time class="blog-date" datetime="${escapeHtml(post.date)}">${escapeHtml(formatHumanDate(post.date))}</time>
@@ -554,8 +554,8 @@ ${bodyHtml}
           </div>
 
           <div class="post-footer-nav">
-            <a href="/blog.html" class="btn btn--outline-dark btn--sm">← All Blog Posts</a>
-            <a href="/contact.html" class="btn btn--dark btn--sm">Request a Free Character Draft →</a>
+            <a href="/blog" class="btn btn--outline-dark btn--sm">← All Blog Posts</a>
+            <a href="/contact" class="btn btn--dark btn--sm">Request a Free Character Draft →</a>
           </div>
         </article>
       </div>
@@ -567,7 +567,7 @@ ${relatedHtml}
       <div class="container container--narrow">
         <h2 class="section-title">Ready to Illustrate Your Comic Book?</h2>
         <p class="section-lead" style="margin-bottom:2rem;">Share your story brief with AirSoft Comics to receive a custom quote and a complimentary character draft within 24 hours.</p>
-        <a href="/contact.html" class="btn btn--amber">Request a Custom Quote →</a>
+        <a href="/contact" class="btn btn--amber">Request a Custom Quote →</a>
       </div>
     </section>
 
@@ -577,12 +577,12 @@ ${relatedHtml}
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="/index.html" class="brand"><img src="/assets/images/brand/airsoft-comics-logo-white.png" alt="AirSoft Comics logo" class="brand-logo brand-logo--footer" width="142" height="52" loading="lazy" /></a>
+          <a href="/" class="brand"><img src="/assets/images/brand/airsoft-comics-logo-white.png" alt="AirSoft Comics logo" class="brand-logo brand-logo--footer" width="142" height="52" loading="lazy" /></a>
           <p class="footer-blurb">AirSoft Comics is a 100% human drawn illustration studio serving authors and indie publishers worldwide.</p>
         </div>
         <div>
           <h3 class="footer-heading">Pages</h3>
-          <ul class="footer-links"><li><a href="/index.html">Home</a></li><li><a href="/services.html">Services &amp; Portfolio</a></li><li><a href="/about.html">About Us</a></li><li><a href="/blog.html">Blog</a></li><li><a href="/contact.html">Contact Us</a></li></ul>
+          <ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/services">Services &amp; Portfolio</a></li><li><a href="/about">About Us</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact Us</a></li></ul>
         </div>
         <div>
           <h3 class="footer-heading">Contact &amp; Legal</h3>
@@ -624,7 +624,7 @@ function syncBlogIndexHtml(posts) {
       {
         '@type': 'Blog',
         name: 'AirSoft Comics Blog & Author Guides',
-        url: `${SITE_ORIGIN}/blog.html`,
+        url: `${SITE_ORIGIN}/blog`,
         publisher: {
           '@type': 'Organization',
           name: SITE_NAME,
@@ -647,7 +647,7 @@ function syncBlogIndexHtml(posts) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_ORIGIN}/` },
-          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_ORIGIN}/blog.html` },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_ORIGIN}/blog` },
         ],
       },
     ],
@@ -696,7 +696,7 @@ function updateSitemapXml(posts) {
   // Also refresh blog.html <lastmod> to newest post date when available
   if (posts.length > 0) {
     xml = xml.replace(
-      /(<loc>https:\/\/airsoftcomics\.com\/blog\.html<\/loc>\s*<lastmod>)[^<]+(<\/lastmod>)/,
+      /(<loc>https:\/\/airsoftcomics\.com\/blog<\/loc>\s*<lastmod>)[^<]+(<\/lastmod>)/,
       `$1${escapeXml(posts[0].updated_date || posts[0].date)}$2`
     );
   }
@@ -724,7 +724,7 @@ function writeRssFeed(posts) {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${escapeXml(SITE_NAME)} Blog &amp; Author Guides</title>
-    <link>${SITE_ORIGIN}/blog.html</link>
+    <link>${SITE_ORIGIN}/blog</link>
     <description>Practical comic book illustration, graphic novel storytelling, and indie publishing guides from AirSoft Comics.</description>
     <language>en-us</language>
     <lastBuildDate>${escapeXml(lastBuildDate)}</lastBuildDate>

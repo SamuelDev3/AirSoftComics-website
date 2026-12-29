@@ -18,7 +18,7 @@ A portfolio filled with dramatic pinup portraits looks impressive at first glanc
 
 ## 1. Review Complete Sequential Pages, Not Just Pinup Art
 
-Standalone character art proves an artist can draw a strong pose, yet comic books live or die on **panel flow, pacing, and visual clarity**. Before hiring a [comic book artist for hire](/services.html), inspect finished interior pages and ask:
+Standalone character art proves an artist can draw a strong pose, yet comic books live or die on **panel flow, pacing, and visual clarity**. Before hiring a [comic book artist for hire](/services), inspect finished interior pages and ask:
 
 * Does your eye move naturally from panel to panel without getting lost?
 * Do characters stay recognizable across wide shots, close ups, and action beats?
@@ -56,4 +56,4 @@ Readers, crowdfunding backers, and publishing platforms expect authentic human c
 
 ### Ready to Bring Your Script to Life?
 
-Explore recent covers and interior pages in our [comic book artist portfolio](/services.html), or share your story outline through our [project inquiry form](/contact.html) to receive a tailored custom quote and a complimentary character draft within 24 hours.
+Explore recent covers and interior pages in our [comic book artist portfolio](/services), or share your story outline through our [project inquiry form](/contact) to receive a tailored custom quote and a complimentary character draft within 24 hours.
