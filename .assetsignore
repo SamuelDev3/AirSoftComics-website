@@ -1,0 +1,11 @@
+.git/
+.magister-cache/
+node_modules/
+build.js
+content/
+.pages.yml
+package.json
+wrangler.jsonc
+.assetsignore
+.gitignore
+.DS_Store
