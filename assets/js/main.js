@@ -581,7 +581,7 @@
           author: {
             '@type': 'Organization',
             name: post.author || 'AirSoft Comics Editorial Team',
-            url: `${SITE_ORIGIN}/about.html`,
+            url: `${SITE_ORIGIN}/about`,
           },
           publisher: {
             '@type': 'Organization',
@@ -601,7 +601,7 @@
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_ORIGIN}/` },
-            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_ORIGIN}/blog.html` },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_ORIGIN}/blog` },
             { '@type': 'ListItem', position: 3, name: post.title, item: canonicalUrl },
           ],
         },
